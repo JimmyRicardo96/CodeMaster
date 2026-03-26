@@ -1,0 +1,7 @@
+package com.jrdm.CodeMaster.Repository;
+
+import com.jrdm.CodeMaster.Entity.CursoEntity;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CursoRepository extends JpaRepository<CursoEntity, Long> {
+}
